@@ -29,7 +29,7 @@ Welcome to my personal portfolio website showcasing my projects, skills, and exp
 ---
 
 ## 📸 Preview
-![Portfolio Screenshot](./images/your-image.png)
+![Portfolio Screenshot](./images/portfolio.png)
 
 ---
 
